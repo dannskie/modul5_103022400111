@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MODUL5_103022400111\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{46906F8E-12A9-4DE9-9F26-4842C4867F32}|MODUL5_103022400111\\MODUL5_103022400111.csproj|d:\\modul5_103022400111\\modul5_103022400111\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{46906F8E-12A9-4DE9-9F26-4842C4867F32}|MODUL5_103022400111\\MODUL5_103022400111.csproj|solutionrelative:modul5_103022400111\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MODUL5_103022400111\\MODUL5_103022400111\\Program.cs",
+              "RelativeDocumentMoniker": "MODUL5_103022400111\\Program.cs",
+              "ToolTip": "D:\\MODUL5_103022400111\\MODUL5_103022400111\\Program.cs",
+              "RelativeToolTip": "MODUL5_103022400111\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T23:51:57.424Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
